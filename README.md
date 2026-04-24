@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-QUBB980112HQTNSR07
+QUBB980112HQTNSR07
